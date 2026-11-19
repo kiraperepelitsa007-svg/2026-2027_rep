@@ -3,8 +3,6 @@
     margin: 0;
     padding: 0;
     font-family: Arial, Helvetica, sans-serif;
-    background-color:lightgray;
-    border: none;
     outline: none;
 }
 
@@ -12,40 +10,81 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
     font-size: 14px;
-    color: #333333;
+    color: #e5e5e5;
+    background-color: #141414;
 }   
 
 form {
-    height: 450px;
-    width: 500px;
-    background-color: #ffffff;
-    padding-left: 18px;
-    border-radius: 4px;
+    width: 680px;
+    max-width: 95%;
+    background-color: #1c1c1c;
+    padding: 25px;
+    border: 1px solid #333;
 }
 
 form h3 {
-    background-color: #fff;
-    text-align: center;
-    font-size: 2.5rem;
-    letter-spacing: -2.8px;
-    margin-top: 10px;
-    margin-bottom: 26px;
+    color: #f0e8c0;
+    text-transform: uppercase;
+    font-size: 30px;
+    margin-bottom: 18px;
+    
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    padding: 14px 10px;
+    border-top: 1px solid #2a2a2a;
+}
+
+.row-msg {
+  align-items: flex-start;
 }
 
 label {
-    background-color: #fff;
-    letter-spacing: -0.6px;
+    color: #cfcfcf;
+    width: 140px;
+    flex-shrink: 0;
+    text-align: right;
+    margin-right: 25px;
+    
 }
 
-input {
-   background-color: #fff;
-   margin-top: 4px;
-   margin-bottom: 16px;
-   height: 40px;
-   padding-left: 10px;
-   width: 460px;
-   border: 1px solid #333333;
-   border-radius: 4px;
+.row-msg label {
+    padding-top: 8px;
+}
+
+input, 
+textarea {
+    flex: 1;
+   background-color: #4a4a4a;
+   color: #ffffff;
+   margin-bottom: 0%;
+   padding: 10px 12px;
+   border: 1px solid #666;
+   
+}
+
+textarea {
+    height: 150px;
+    resize: none;
+
+}
+
+submit-wrap {
+    display: flex;
+    justify-content: flex-end;
+    padding: 16px 10px;
+    border-top: 1px solid #2a2a2a;
+}
+
+button {
+    background-color: #d6291f;
+    border: none;
+    color: #ffffff;
+    padding: 12px 24px;
+    cursor: pointer;
+    float: right;
 }

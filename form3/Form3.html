@@ -4,35 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form3</title>
-    <link rel="stylesheet" href="styleform3.css">
+    <link rel="stylesheet" href="styleForm3.css">
 </head>
 <body>
      <form action="#">
          <h3>Contact Form</h3>
-         <label for="userName">Full name *</label> <br>
+
+         <div class="row">
+         <label for="userName">Full name *</label> 
          <input 
                type="text"
                name="userName"
                id="userName"
                placeholder=""
             > 
-            <br>
-         <label for="email">Email *</label> <br>
+         </div>
+
+         <div class="row">
+         <label for="email">Email *</label> 
          <input 
                type="email"
                name="email"
                id="email"
                placeholder=""
             > 
-            <br>
-         <label for="password">Subject*</label> <br>
+            </div>
+
+            <div class="row">
+         <label for="subject">Subject *</label> <br>
          <input 
                type="text"
                name="subject"
                id="subject"
                placeholder=""
             > 
-            <br>
+            </div>
+
+            <div class="row row-msg">
              <label for="message">Message *</label> <br>
             <textarea 
                 name="message"
@@ -40,6 +48,11 @@
                 placeholder=""
             >
         </textarea>
+            </div>
+
+            <div class="submit-wrap">
                 <button type="submit">Submit Form</button>
+            </div>
+        </form>
 </body>
 </html>
